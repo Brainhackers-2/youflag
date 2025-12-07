@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RT Sénégal - Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Effet de particules -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MRT</div>
+                <div class="logo-text">
+                    <h1>RT Sénégal</h1>
+                    <p>Radio Télévision du Sénégal</p>
+                </div>
+            </a>
+            
+            <div class="live-badge">
+                <i class="fas fa-circle"></i>
+                EN DIRECT
+            </div>
+            
+            <nav>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="equipe.html">Équipe</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <video autoplay muted loop class="hero-video">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-group-of-african-people-dancing-at-a-party-3971-large.mp4" type="video/mp4">
+        </video>
+        
+        <div class="hero-content">
+            <h1>L'information en direct du Sénégal</h1>
+            <p>La Radio Télévision Sénégalaise vous propose l'actualité, les journaux et émissions en continu. Restez connectés à l'information qui compte.</p>
+            <div class="hero-btns">
+                <a href="journal.html" class="btn">Voir le journal</a>
+                <a href="programmes.html" class="btn btn-outline">Programmation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Actualités -->
+    <section id="actualites" class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dernières Actualités</h2>
+                <p>Suivez en temps réel les dernières nouvelles du Sénégal et du monde</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Politique</div>
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 1">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Le Président annonce de nouvelles mesures économiques</h3>
+                        <p class="news-excerpt">Le chef de l'État a dévoilé ce matin un plan de relance pour soutenir les entreprises sénégalaises affectées par la crise mondiale.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Il y a 2h</span>
+                            <span><i class="far fa-eye"></i> 4.5K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Sport</div>
+                        <img src="https://images.unsplash.com/photo-1545912452-8aea7e25a3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 2">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Les Lions de la Téranga se préparent pour la CAN</h3>
+                        <p class="news-excerpt">L'équipe nationale entame sa préparation pour la prochaine Coupe d'Afrique des Nations avec un stage à Thiès.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Il y a 5h</span>
+                            <span><i class="far fa-eye"></i> 8.2K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Culture</div>
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 3">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Festival International de Jazz de Saint-Louis : Édition record</h3>
+                        <p class="news-excerpt">La 30ème édition du festival a attiré plus de 50 000 visiteurs venus du monde entier pour célébrer le jazz africain.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Hier</span>
+                            <span><i class="far fa-eye"></i> 6.1K vues</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn" style="margin-top: 50px;">
+                <a href="actualites.html" class="btn">Voir toutes les actualités</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col footer-about">
+                    <h4>RT Sénégal</h4>
+                    <p>Première chaîne de radio-télévision publique du Sénégal, au service de l'information et de la culture depuis 1973.</p>
+                    <div class="social-contact" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="actualites.html"><i class="fas fa-chevron-right"></i> Actualités</a></li>
+                        <li><a href="journal.html"><i class="fas fa-chevron-right"></i> Journal</a></li>
+                        <li><a href="programmes.html"><i class="fas fa-chevron-right"></i> Programmes</a></li>
+                        <li><a href="equipe.html"><i class="fas fa-chevron-right"></i> Équipe</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Nos Chaînes</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sénégal TV</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Radio Sénégal</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sport</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Culture</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Info 24/7</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Abonnez-vous pour recevoir nos dernières actualités et programmes</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 RT Sénégal. Tous droits réservés. | Conçu avec passion au Sénégal</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

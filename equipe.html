@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RT Sénégal - Notre Équipe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Effet de particules -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MRT</div>
+                <div class="logo-text">
+                    <h1>RT Sénégal</h1>
+                    <p>Radio Télévision du Sénégal</p>
+                </div>
+            </a>
+            
+            <div class="live-badge">
+                <i class="fas fa-circle"></i>
+                EN DIRECT
+            </div>
+            
+            <nav>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="equipe.html" class="active">Équipe</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+        <div class="hero-content">
+            <h1>Notre Équipe</h1>
+            <p>Rencontrez les professionnels qui font RT Sénégal</p>
+        </div>
+    </section>
+
+    <!-- Section Équipe -->
+    <section id="equipe" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>La Rédaction</h2>
+                <p>Notre équipe de journalistes et présentateurs</p>
+            </div>
+            
+            <div class="team-filters" style="display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap;">
+                <button class="btn active">Tous</button>
+                <button class="btn btn-outline">Direction</button>
+                <button class="btn btn-outline">Journalistes</button>
+                <button class="btn btn-outline">Animateurs</button>
+                <button class="btn btn-outline">Technique</button>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Directeur" class="team-photo">
+                    <h3 class="team-name">Mamadou Ndiaye</h3>
+                    <p class="team-role">Directeur de l'Information</p>
+                    <p class="team-bio">20 ans d'expérience dans le journalisme. Ancien correspondant à l'étranger pour plusieurs médias internationaux.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Journaliste" class="team-photo">
+                    <h3 class="team-name">Aminata Diallo</h3>
+                    <p class="team-role">Journaliste Politique</p>
+                    <p class="team-bio">Spécialiste des questions politiques et gouvernementales. Lauréate du Prix du journalisme d'investigation 2022.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Animateur" class="team-photo">
+                    <h3 class="team-name">Souleymane Diop</h3>
+                    <p class="team-role">Animateur Radio</p>
+                    <p class="team-bio">Voix emblématique de la radio sénégalaise. Animateur de l'émission matinale "Le Réveil Sénégalais".</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Journaliste" class="team-photo">
+                    <h3 class="team-name">Fatou Bâ</h3>
+                    <p class="team-role">Journaliste Culturelle</p>
+                    <p class="team-bio">Passionnée par les arts et la culture sénégalaise. Productrice de l'émission "Culture et Patrimoine".</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Départements -->
+    <section style="padding: 80px 0; background: var(--darker);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Départements</h2>
+                <p>Découvrez les différentes équipes qui composent RT Sénégal</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="team-icon" style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3 class="team-name">Rédaction</h3>
+                    <p class="team-role">L'équipe en charge de la collecte et du traitement de l'information</p>
+                    <p class="team-bio">Notre équipe de journalistes expérimentés travaille sans relâche pour vous apporter des informations précises et vérifiées.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-icon" style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <h3 class="team-name">Production Radio</h3>
+                    <p class="team-role">Création et diffusion des programmes radio</p>
+                    <p class="team-bio">Nos animateurs et techniciens radio produisent des émissions de qualité diffusées sur l'ensemble du territoire.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-icon" style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3 class="team-name">Production Télévision</h3>
+                    <p class="team-role">Création et diffusion des programmes télévisés</p>
+                    <p class="team-bio">Des équipes techniques et créatives qui produisent des émissions, journaux télévisés et documentaires.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="team-icon" style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3 class="team-name">Technique et Support</h3>
+                    <p class="team-role">Maintenance et support technique</p>
+                    <p class="team-bio">L'équipe qui assure le bon fonctionnement technique de nos installations et studios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Même footer que index.html -->
+
+      
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col footer-about">
+                    <h4>RT Sénégal</h4>
+                    <p>Première chaîne de radio-télévision publique du Sénégal, au service de l'information et de la culture depuis 1973.</p>
+                    <div class="social-contact" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="actualites.html"><i class="fas fa-chevron-right"></i> Actualités</a></li>
+                        <li><a href="journal.html"><i class="fas fa-chevron-right"></i> Journal</a></li>
+                        <li><a href="programmes.html"><i class="fas fa-chevron-right"></i> Programmes</a></li>
+                        <li><a href="equipe.html"><i class="fas fa-chevron-right"></i> Équipe</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Nos Chaînes</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sénégal TV</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Radio Sénégal</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sport</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Culture</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Info 24/7</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Abonnez-vous pour recevoir nos dernières actualités et programmes</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 RT Sénégal. Tous droits réservés. | Conçu avec passion au Sénégal</p>
+            </div>
+        </div>
+ 
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

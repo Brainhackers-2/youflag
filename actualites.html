@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RT Sénégal - Actualités</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Effet de particules -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MRT</div>
+                <div class="logo-text">
+                    <h1>RT Sénégal</h1>
+                    <p>Radio Télévision du Sénégal</p>
+                </div>
+            </a>
+            
+            <div class="live-badge">
+                <i class="fas fa-circle"></i>
+                EN DIRECT
+            </div>
+            
+            <nav>
+                <button class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="actualites.html" class="active">Actualités</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="equipe.html">Équipe</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1463171379579-3fdfb86d6285?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');">
+        <div class="hero-content">
+            <h1>Actualités</h1>
+            <p>Toute l'actualité du Sénégal et du monde en continu</p>
+        </div>
+    </section>
+
+    <!-- Section Actualités -->
+    <section id="actualites" class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Toutes les Actualités</h2>
+                <p>Restez informé avec les dernières nouvelles</p>
+            </div>
+            
+            <div class="filters" style="display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap;">
+                <button class="btn active">Toutes</button>
+                <button class="btn btn-outline">Politique</button>
+                <button class="btn btn-outline">Économie</button>
+                <button class="btn btn-outline">Sport</button>
+                <button class="btn btn-outline">Culture</button>
+            </div>
+            
+            <div class="news-grid">
+                <!-- Article 1 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Politique</div>
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 1">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Le Président annonce de nouvelles mesures économiques</h3>
+                        <p class="news-excerpt">Le chef de l'État a dévoilé ce matin un plan de relance pour soutenir les entreprises sénégalaises affectées par la crise mondiale.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Il y a 2h</span>
+                            <span><i class="far fa-eye"></i> 4.5K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Article 2 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Sport</div>
+                        <img src="https://images.unsplash.com/photo-1545912452-8aea7e25a3d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 2">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Les Lions de la Téranga se préparent pour la CAN</h3>
+                        <p class="news-excerpt">L'équipe nationale entame sa préparation pour la prochaine Coupe d'Afrique des Nations avec un stage à Thiès.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Il y a 5h</span>
+                            <span><i class="far fa-eye"></i> 8.2K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Article 3 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Culture</div>
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 3">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Festival International de Jazz de Saint-Louis : Édition record</h3>
+                        <p class="news-excerpt">La 30ème édition du festival a attiré plus de 50 000 visiteurs venus du monde entier pour célébrer le jazz africain.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Hier</span>
+                            <span><i class="far fa-eye"></i> 6.1K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Article 4 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Économie</div>
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 4">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Croissance économique de 7,2% au premier trimestre</h3>
+                        <p class="news-excerpt">Le Sénégal enregistre une croissance économique exceptionnelle grâce aux secteurs agricole et numérique.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Aujourd'hui</span>
+                            <span><i class="far fa-eye"></i> 3.2K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Article 5 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Santé</div>
+                        <img src="https://images.unsplash.com/photo-1581595219318-0bf4496a0d8a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 5">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Nouveau centre hospitalier inauguré à Dakar</h3>
+                        <p class="news-excerpt">Le plus grand centre médical d'Afrique de l'Ouest ouvre ses portes avec des équipements de pointe.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Hier</span>
+                            <span><i class="far fa-eye"></i> 5.4K vues</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Article 6 -->
+                <div class="news-card">
+                    <div class="news-img">
+                        <div class="news-category">Éducation</div>
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Actualité 6">
+                    </div>
+                    <div class="news-content">
+                        <h3 class="news-title">Réforme du système éducatif sénégalais</h3>
+                        <p class="news-excerpt">Le gouvernement présente son plan pour améliorer la qualité de l'enseignement supérieur.</p>
+                        <div class="news-meta">
+                            <span><i class="far fa-clock"></i> Il y a 3 jours</span>
+                            <span><i class="far fa-eye"></i> 4.8K vues</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination" style="display: flex; justify-content: center; gap: 10px; margin-top: 50px;">
+                <a href="#" class="btn btn-outline"><i class="fas fa-chevron-left"></i></a>
+                <a href="#" class="btn active">1</a>
+                <a href="#" class="btn btn-outline">2</a>
+                <a href="#" class="btn btn-outline">3</a>
+                <a href="#" class="btn btn-outline"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Même footer que index.html -->
+
+
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col footer-about">
+                    <h4>RT Sénégal</h4>
+                    <p>Première chaîne de radio-télévision publique du Sénégal, au service de l'information et de la culture depuis 1973.</p>
+                    <div class="social-contact" style="margin-top: 20px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="actualites.html"><i class="fas fa-chevron-right"></i> Actualités</a></li>
+                        <li><a href="journal.html"><i class="fas fa-chevron-right"></i> Journal</a></li>
+                        <li><a href="programmes.html"><i class="fas fa-chevron-right"></i> Programmes</a></li>
+                        <li><a href="equipe.html"><i class="fas fa-chevron-right"></i> Équipe</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Nos Chaînes</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sénégal TV</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Radio Sénégal</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Sport</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Culture</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> RT Info 24/7</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Abonnez-vous pour recevoir nos dernières actualités et programmes</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 RT Sénégal. Tous droits réservés. | Conçu avec passion au Sénégal</p>
+            </div>
+        </div>
+    
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
